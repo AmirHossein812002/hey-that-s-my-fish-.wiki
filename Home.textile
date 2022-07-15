@@ -1,0 +1,3 @@
+Welcome to the hey that's my fish wiki!
+this project was written with dev C++ ide and using allegro library!
+to run this project installing allegro is necessary!
